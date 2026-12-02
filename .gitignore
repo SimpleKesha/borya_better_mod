@@ -1,0 +1,46 @@
+# Gradle / build
+.gradle/
+build/
+out/
+bin/
+target/
+*.class
+
+# Minecraft run files
+run/
+logs/
+crash-reports/
+saves/
+config/
+mods/
+resourcepacks/
+shaderpacks/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи и временные файлы
+*.log
+latest.log
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# Архивы сборок (готовый jar лучше прикреплять в GitHub Releases)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!Borya-new.jar
